@@ -55,6 +55,8 @@ website:
             text: "reachr: tools for working with Emlid RTK-GNSS receivers"
       - href: join-us.qmd
         text: "Join us"
+      - href: https://field2ipm.github.io/
+        text: "IPM Workshop"
       - href: contact.qmd
         text: "Contact"
     right:
