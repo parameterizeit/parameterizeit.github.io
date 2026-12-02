@@ -32,7 +32,7 @@
 
 - Dominique (Dom) Pham, RMBL education program (2022), *Ph.D. student in the [Heyduk Lab](https://www.kheyduk.net/) at the University of Connecticut*
 
-- Maggie Zeh, RMBL education program (2021), *Masters student in social work of ecological resilience and adaptation at Denver University*
+- Maggie Zeh, RMBL education program (2021), *ESG Data Governance intern at VF Corporation*
 
 - Sydney Petersen, RMBL education program (2020), *professional athlete*
 
@@ -42,13 +42,13 @@
 
 - Jake Davis, plant demography fieldwork at RMBL (2025-2026)
 
-- [Emily Kresin](https://www.linkedin.com/in/emily-kresin), plant demography fieldwork at RMBL (2024)
+- [Emily Kresin](https://www.linkedin.com/in/emily-kresin), plant demography fieldwork at RMBL (2024), *Masters student in the [Breckheimer Lab](https://western.edu/people/ian-breckheimer-phd/) at Western Colorado University*
 
 - E Redick, phenology fieldwork at NCSU (2024)
 
 - Sarah Hoffman, plant demography fieldwork at RMBL (2023), *biologist at TRC Companies*
 
-- [Nicole Burroughs](people/burroughs-n/about.qmd), lab manager at NCSU (2022-2023), *Ph.D. student in the DICE Lab*
+- [Nicole Burroughs](people/burroughs-n/about.qmd), lab manager at NCSU (2022-2023), *Ph.D. candidate in the DICE Lab*
 
 - Ce Compton, plant demography fieldwork at RMBL (2022), *biological consulting technician*
 
@@ -62,4 +62,4 @@
 
 - [Val Watson](https://www.linkedin.com/in/val-watson-885346291), plant demography fieldwork at RMBL (2018-2019), *Forest Management Research Assistant at the [Schoodic Institute](https://schoodicinstitute.org/), Acadia National Park*
 
-- [Peter Innes](https://peterinnes.net/), plant demography fieldwork at RMBL (2015-2017), *postdoc in evolutionary genetics in the [Kane Lab](https://nkane.weebly.com/index.html) at the University of Colorado*
+- [Peter Innes](https://peterinnes.net/), plant demography fieldwork at RMBL (2015-2017), *postdoc in evolutionary genetics in the [Todesco Lab](https://todescolab.msl.ubc.ca/) at the University of British Columbia*

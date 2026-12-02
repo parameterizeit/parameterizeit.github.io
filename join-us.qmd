@@ -6,14 +6,8 @@ We work at the **interface of experiments, mathematical models, and theory** to 
 
 ## Graduate students
 
-```{=html}
-<!--# ::: callout-note
-## For the Fall 2026 admission cycle, we are only able to consider applicants who would bring fellowship funding to support their tuition, fees, and stipend for the initial few years. Please make sure to highlight the fellowships you're eligible for, and ideas for your application when you contact us.
-::: -->
-```
-
 ::: callout-note
-## The 2026-27 academic year admission cycle has closed. The 2027-28 academic year admission cycle begins in late summer/early fall with applications due between December 2026-January 2027. *(March 2026)*
+## For the Fall 2026 admission cycle, we are only able to consider applicants who would bring fellowship funding to support their tuition, fees, and stipend for the initial few years. Please make sure to highlight the fellowships you're eligible for, and ideas for your application when you contact us. (Dec 2026)
 :::
 
 Prospective graduate students who want to do ecological research on questions related to biodiversity in changing environments should [email Dr. Petry](people/petry-w/about.qmd) in the late summer or early fall (July-October) with the following pieces of information:
@@ -39,7 +33,7 @@ Applying to graduate programs is very different from applying to undergraduate p
 ## Postdocs
 
 ::: callout-note
-## There are no funded postdoc opportunities at this time. Please contact us if you're interested to pursue a postdoctoral fellowship. *(March 2026)*
+## There are no funded postdoc opportunities at this time. Please contact us if you're interested to pursue a postdoctoral fellowship. *(Dec 2026)*
 :::
 
 Prospective postdocs should have a relevant research background, demonstrated publication record, and clear motivation for why they’d like to join the lab. There are three mechanisms through which this can happen:
@@ -57,7 +51,7 @@ For advertised positions, specific application instructions will be included in 
 ## Undergraduate students
 
 ::: callout-note
-## There are no open undergraduate research opportunities at this time. *(March 2026)*
+## There are no open undergraduate research opportunities at this time. *(Dec 2026)*
 :::
 
 Participating in undergraduate research is an unparalleled way to engage in the scientific discovery process and explore the possibility of a career in research. We anticipate regular openings during the academic year to assist with research projects for course credit, fulfillment of a degree requirement, work study, or pay ( more here). Interested undergraduates should email me with a paragraph outlining their motivation and preparedness for research (e.g., relevant coursework or previous research experience).
@@ -67,7 +61,7 @@ We also may have opportunities during the summer to engage in field research in 
 ## Seasonal field technicians
 
 ::: callout-note
-## There are no seasonal field technician opportunities at this time. *(March 2026)*
+## There are no seasonal field technician opportunities at this time. *(Dec 2026)*
 :::
 
 We typically hire 1-2 summer field technicians to help us collect data from ongoing projects in Colorado (plant population responses to climate change) and/or Michigan (microbial food webs in Sarracenia pitcher plants). Advertisements for these openings will be announced here, on [ECOLOG](https://ecologicalsocietyofamerica.org/membership/ecolog/), and other platforms in January/February for fieldwork occurring from June through August. These are great opportunities for nearly- or recently-graduated undergraduate students thinking about graduate school in ecology or work in the environmental sciences. These positions are paid at a competitive hourly rate, plus travel to/from the field station and on-site housing.
